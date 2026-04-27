@@ -1,0 +1,26 @@
+@media only screen and (min-width: 60rem) {
+  header {
+    padding: 3rem 1rem;
+  }
+
+  header h1 {
+    font-size: 4rem;
+  }
+
+  main {
+    padding: 2rem 1rem;
+  }
+
+  .cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5);
+  }
+}
